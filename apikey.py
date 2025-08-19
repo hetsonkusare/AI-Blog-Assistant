@@ -1,0 +1,2 @@
+openai_api_key = "AIzaSyC54PO7di8sbFRrFJfRrVkq9wohXcrR8_Y"
+google_gemini_api_key = "AIzaSyC54PO7di8sbFRrFJfRrVkq9wohXcrR8_Y"
